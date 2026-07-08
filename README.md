@@ -1,4 +1,4 @@
-# 🍷 Wine Quality Predictor
+#  Wine Quality Predictor
 
 A simple Streamlit web app that predicts wine quality (on a 0–10 scale) from its chemical properties, using a trained scikit-learn pipeline.
 
@@ -14,7 +14,7 @@ A simple Streamlit web app that predicts wine quality (on a 0–10 scale) from i
 - Python 3.8+
 - A trained model file named `wine_quality_pipeline.pkl` in the same directory as the app (a scikit-learn `Pipeline` bundling any preprocessing/scaling with the regression model)
 
-### Python packages
+### Python packages used
 
 ```
 streamlit
@@ -23,29 +23,14 @@ joblib
 scikit-learn
 ```
 
-Install them with:
-
-```bash
-pip install streamlit pandas joblib scikit-learn
-```
+Deployment link:
+https://winelive-ang3c2kjcuamc5w8avw5xz.streamlit.app/
 
 ## Setup
 
 1. Clone or download this repository.
 2. Make sure `wine_quality_pipeline.pkl` is placed in the same folder as the app file.
 3. Install the dependencies listed above.
-
-## Running the app
-
-From the project folder, run:
-
-```bash
-streamlit run wine_quality_app.py
-```
-
-> Replace `wine_quality_app.py` with whatever you've named the app file locally. The filename you pass to `streamlit run` must exactly match the file on disk, and you must run the command from the folder that contains it (or provide the full path).
-
-Streamlit will open the app in your default browser, typically at `http://localhost:8501`.
 
 ## Usage
 
